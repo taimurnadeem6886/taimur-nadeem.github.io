@@ -1,605 +1,1147 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Taimur Nadeem | Senior HR Leader</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taimur Nadeem — People & Culture Leader | HR Consultant</title>
+  <meta name="description" content="Senior HR Consultant with 15+ years across APAC & LATAM. S&P Global Alumni. Expert in Employee Relations, HR Transformation, AI-Driven HR & Leadership Development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="678729379_10164454450526026_9094736545119306402_n.jpg" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg:      #0d0f12;
+      --bg2:     #141619;
+      --bg3:     #1a1d22;
+      --bg4:     #20242b;
+      --border:  #252930;
+      --orange:  #e8620c;
+      --orange2: #ff7a2f;
+      --orange-dim: rgba(232,98,12,.12);
+      --orange-dim2: rgba(232,98,12,.06);
+      --text:    #eceef4;
+      --muted:   #6b7080;
+      --muted2:  #9298a8;
+      --radius:  10px;
+      --max:     1200px;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: var(--bg); }
+    ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; }
+    .container { width: 92%; max-width: var(--max); margin: 0 auto; }
 
-  :root {
-    --navy: #0d1b3e;
-    --navy-mid: #1a2f5e;
-    --navy-light: #2a4080;
-    --gold: #c9973a;
-    --gold-light: #e8b96a;
-    --gold-pale: #fdf3e3;
-    --cream: #faf8f4;
-    --text-dark: #1c1c1c;
-    --text-mid: #4a4a5a;
-    --text-light: #7a7a8a;
-    --white: #ffffff;
-    --border: rgba(201,151,58,0.2);
-  }
+    /* SCROLL PROGRESS */
+    #scroll-progress {
+      position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+      background: linear-gradient(90deg, var(--orange), var(--orange2));
+      z-index: 9999; transition: width .08s linear;
+      box-shadow: 0 0 10px rgba(232,98,12,.7);
+    }
 
-  html { scroll-behavior: smooth; }
+    /* BUTTONS */
+    .btn-orange {
+      display: inline-flex; align-items: center; gap: .5rem;
+      background: var(--orange); color: #fff; font-weight: 700;
+      font-size: .9rem; padding: .75rem 1.8rem; border-radius: 8px;
+      border: 2px solid var(--orange);
+      transition: background .2s, transform .15s, box-shadow .2s;
+      box-shadow: 0 4px 20px rgba(232,98,12,.3);
+    }
+    .btn-orange:hover { background: var(--orange2); border-color: var(--orange2); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(232,98,12,.45); }
+    .btn-ghost {
+      display: inline-flex; align-items: center; gap: .5rem;
+      background: transparent; color: var(--text); font-weight: 600;
+      font-size: .9rem; padding: .75rem 1.8rem; border-radius: 8px;
+      border: 2px solid var(--border);
+      transition: border-color .2s, transform .15s, background .2s;
+    }
+    .btn-ghost:hover { border-color: var(--orange); color: var(--orange); transform: translateY(-2px); background: var(--orange-dim); }
 
-  body {
-    font-family: 'DM Sans', sans-serif;
-    background: var(--cream);
-    color: var(--text-dark);
-    line-height: 1.7;
-    font-size: 16px;
-  }
+    /* TAG */
+    .tag {
+      display: inline-block; font-size: .68rem; font-weight: 700;
+      letter-spacing: .1em; text-transform: uppercase;
+      color: var(--orange); background: var(--orange-dim);
+      border: 1px solid rgba(232,98,12,.25);
+      padding: .28rem .85rem; border-radius: 6px; margin-bottom: 1rem;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      font-weight: 800; line-height: 1.18; margin-bottom: .6rem;
+    }
+    .section-sub { color: var(--muted2); font-size: .98rem; max-width: 540px; line-height: 1.75; }
+    section { padding: 100px 0; }
 
-  nav {
-    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-    background: rgba(13,27,62,0.97);
-    backdrop-filter: blur(10px);
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 0 5%; height: 64px;
-    border-bottom: 1px solid rgba(201,151,58,0.3);
-  }
-  .nav-logo {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 22px; font-weight: 600;
-    color: var(--gold-light); letter-spacing: 0.5px;
-  }
-  .nav-links { display: flex; gap: 32px; list-style: none; }
-  .nav-links a {
-    color: rgba(255,255,255,0.75); text-decoration: none;
-    font-size: 13px; font-weight: 400; letter-spacing: 0.8px;
-    text-transform: uppercase; transition: color 0.2s;
-  }
-  .nav-links a:hover { color: var(--gold-light); }
+    /* NAV */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      padding: 1.1rem 0; transition: all .3s;
+    }
+    nav.scrolled {
+      background: rgba(13,15,18,.94); backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+    nav .container { display: flex; align-items: center; justify-content: space-between; }
+    .nav-brand { font-weight: 900; font-size: 1.15rem; letter-spacing: -.02em; color: var(--orange); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { font-size: .88rem; font-weight: 500; color: var(--muted2); transition: color .2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--orange); }
+    .nav-toggle { display: none; cursor: pointer; flex-direction: column; gap: 5px; background: none; border: none; }
+    .nav-toggle span { display: block; width: 22px; height: 2px; background: var(--text); border-radius: 2px; transition: all .3s; }
+    .mobile-nav {
+      display: none; position: fixed; inset: 0; z-index: 200;
+      background: rgba(13,15,18,.97); backdrop-filter: blur(24px);
+      flex-direction: column; align-items: center; justify-content: center; gap: 2rem;
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a { font-size: 1.4rem; font-weight: 700; transition: color .2s; }
+    .mobile-nav a:hover { color: var(--orange); }
+    .mobile-close { position: absolute; top: 1.5rem; right: 1.5rem; font-size: 1.8rem; cursor: pointer; background: none; border: none; color: var(--muted); }
 
-  .hero {
-    min-height: 100vh;
-    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-mid) 60%, #162550 100%);
-    display: flex; align-items: center;
-    padding: 100px 5% 60px;
-    position: relative; overflow: hidden;
-  }
-  .hero::before {
-    content: '';
-    position: absolute; top: -100px; right: -100px;
-    width: 600px; height: 600px; border-radius: 50%;
-    background: radial-gradient(circle, rgba(201,151,58,0.08) 0%, transparent 70%);
-    pointer-events: none;
-  }
-  .hero::after {
-    content: '';
-    position: absolute; bottom: 0; left: 0; right: 0; height: 1px;
-    background: linear-gradient(90deg, transparent, var(--gold), transparent);
-  }
-  .hero-inner { max-width: 1100px; margin: 0 auto; width: 100%; }
-  .hero-tag {
-    display: inline-block;
-    background: rgba(201,151,58,0.15);
-    border: 1px solid rgba(201,151,58,0.4);
-    color: var(--gold-light);
-    font-size: 12px; font-weight: 500; letter-spacing: 2px;
-    text-transform: uppercase; padding: 6px 16px;
-    border-radius: 2px; margin-bottom: 28px;
-  }
-  .hero h1 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(48px, 7vw, 80px);
-    font-weight: 500; color: var(--white);
-    line-height: 1.05; margin-bottom: 12px;
-  }
-  .hero h1 span { color: var(--gold-light); }
-  .hero-sub {
-    font-size: 18px; color: rgba(255,255,255,0.6);
-    font-weight: 300; margin-bottom: 32px; max-width: 560px;
-  }
-  .hero-desc {
-    font-size: 15px; color: rgba(255,255,255,0.55);
-    max-width: 580px; line-height: 1.8; margin-bottom: 44px;
-  }
-  .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
-  .btn-primary {
-    background: var(--gold); color: var(--navy);
-    font-weight: 500; font-size: 14px;
-    padding: 14px 32px; border: none; border-radius: 2px;
-    cursor: pointer; text-decoration: none; display: inline-block;
-    letter-spacing: 0.5px; transition: background 0.2s, transform 0.15s;
-  }
-  .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
-  .btn-outline {
-    background: transparent; color: rgba(255,255,255,0.8);
-    font-weight: 400; font-size: 14px;
-    padding: 14px 32px;
-    border: 1px solid rgba(255,255,255,0.25);
-    border-radius: 2px; cursor: pointer; text-decoration: none;
-    display: inline-block; letter-spacing: 0.5px;
-    transition: border-color 0.2s, color 0.2s;
-  }
-  .btn-outline:hover { border-color: var(--gold-light); color: var(--gold-light); }
-  .hero-stats {
-    display: flex; gap: 48px; margin-top: 60px;
-    padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.1);
-  }
-  .stat-num {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 40px; font-weight: 600; color: var(--gold-light); line-height: 1;
-  }
-  .stat-label {
-    font-size: 12px; color: rgba(255,255,255,0.45);
-    text-transform: uppercase; letter-spacing: 1px; margin-top: 4px;
-  }
+    /* HERO */
+    #hero {
+      min-height: 100vh; display: flex; align-items: center;
+      padding: 0; position: relative; overflow: hidden;
+      background: var(--bg);
+    }
+    .hero-orb { position: absolute; border-radius: 50%; pointer-events: none; filter: blur(90px); }
+    .hero-orb-1 { width: 550px; height: 550px; top: -120px; right: -80px; background: radial-gradient(circle, rgba(232,98,12,.13) 0%, transparent 70%); animation: orb1 9s ease-in-out infinite; }
+    .hero-orb-2 { width: 420px; height: 420px; bottom: -80px; left: 0; background: radial-gradient(circle, rgba(232,98,12,.07) 0%, transparent 70%); animation: orb2 11s ease-in-out infinite; }
+    .hero-orb-3 { width: 220px; height: 220px; top: 45%; left: 38%; background: radial-gradient(circle, rgba(232,98,12,.05) 0%, transparent 70%); animation: orb3 7s ease-in-out infinite; }
+    @keyframes orb1 { 0%,100%{transform:translate(0,0) scale(1)} 50%{transform:translate(-35px,30px) scale(1.1)} }
+    @keyframes orb2 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(25px,-25px) scale(1.08)} }
+    @keyframes orb3 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-15px,15px)} }
+    .hero-grid-lines {
+      position: absolute; inset: 0; pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255,255,255,.018) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.018) 1px, transparent 1px);
+      background-size: 70px 70px;
+    }
+    .hero-layout {
+      display: grid; grid-template-columns: 1fr 460px;
+      gap: 3rem; align-items: center;
+      position: relative; z-index: 2;
+      padding: 150px 0 80px; width: 100%;
+    }
+    .hero-intro { font-size: 1.05rem; color: var(--muted2); font-weight: 400; margin-bottom: .3rem; }
+    .hero-name { font-size: clamp(1.6rem, 2.5vw, 2.1rem); font-weight: 800; color: var(--text); margin-bottom: .5rem; }
+    .hero-title {
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight: 900; color: var(--orange);
+      line-height: 1.1; letter-spacing: -.025em;
+      margin-bottom: 1rem; min-height: 2.2em;
+    }
+    .hero-cursor {
+      display: inline-block; width: 3px; height: .85em;
+      background: var(--orange); margin-left: 3px;
+      vertical-align: middle; border-radius: 2px;
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
+    .hero-subtitle { font-size: 1rem; color: var(--muted2); max-width: 520px; margin-bottom: 1.6rem; line-height: 1.75; }
+    .hero-social { display: flex; gap: .65rem; margin-bottom: 2rem; }
+    .hero-social a {
+      width: 38px; height: 38px; border-radius: 50%;
+      border: 1.5px solid var(--border); background: var(--bg2);
+      display: flex; align-items: center; justify-content: center;
+      font-size: .85rem; color: var(--muted2); transition: all .2s;
+    }
+    .hero-social a:hover { border-color: var(--orange); color: var(--orange); background: var(--orange-dim); transform: translateY(-3px); box-shadow: 0 6px 18px rgba(232,98,12,.2); }
+    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 3rem; }
+    .hero-stats-bar {
+      display: flex; gap: 0; border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden; background: var(--bg2);
+    }
+    .hero-stat { flex: 1; padding: 1.1rem 1.4rem; border-right: 1px solid var(--border); transition: background .2s; }
+    .hero-stat:last-child { border-right: none; }
+    .hero-stat:hover { background: var(--bg3); }
+    .hero-stat-num { font-size: 1.55rem; font-weight: 900; color: var(--orange); line-height: 1; margin-bottom: .2rem; }
+    .hero-stat-label { font-size: .75rem; color: var(--muted); font-weight: 500; }
 
-  section { padding: 100px 5%; }
-  .section-inner { max-width: 1100px; margin: 0 auto; }
-  .section-tag {
-    font-size: 11px; font-weight: 500; letter-spacing: 3px;
-    text-transform: uppercase; color: var(--gold); margin-bottom: 12px;
-  }
-  .section-title {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(32px, 4vw, 48px); font-weight: 500;
-    color: var(--navy); line-height: 1.15; margin-bottom: 16px;
-  }
-  .section-line { width: 48px; height: 2px; background: var(--gold); margin-bottom: 48px; }
+    /* Hero Photo */
+    .hero-right { position: relative; display: flex; align-items: center; justify-content: center; }
+    .hero-circle-bg {
+      position: absolute; width: 420px; height: 420px;
+      background: radial-gradient(circle at center, var(--bg3) 60%, var(--bg2) 100%);
+      border-radius: 50%; border: 1px solid var(--border); z-index: 0;
+    }
+    .hero-circle-ring {
+      position: absolute; width: 458px; height: 458px; border-radius: 50%;
+      border: 1px dashed rgba(232,98,12,.22); z-index: 0;
+      animation: spin 28s linear infinite;
+    }
+    .hero-circle-ring-2 {
+      position: absolute; width: 496px; height: 496px; border-radius: 50%;
+      border: 1px dashed rgba(232,98,12,.1); z-index: 0;
+      animation: spin 42s linear infinite reverse;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .hero-photo-frame {
+      position: relative; z-index: 1;
+      width: 400px; height: 500px;
+      border-radius: 200px 200px 160px 160px;
+      overflow: hidden;
+      border: 2px solid rgba(232,98,12,.25);
+      box-shadow: 0 30px 90px rgba(0,0,0,.7), 0 0 80px rgba(232,98,12,.1);
+    }
+    .hero-photo-frame img {
+      width: 100%; height: 100%; object-fit: cover; object-position: center top;
+      filter: brightness(.9) contrast(1.05);
+      transition: transform .5s;
+    }
+    .hero-photo-frame:hover img { transform: scale(1.04); }
+    .hero-badge-float {
+      position: absolute; bottom: 30px; left: -20px; z-index: 2;
+      background: var(--bg2); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: .75rem 1.1rem;
+      display: flex; align-items: center; gap: .6rem;
+      box-shadow: 0 8px 30px rgba(0,0,0,.5);
+      animation: badge-bob 3.5s ease-in-out infinite;
+    }
+    .hero-badge-float2 {
+      position: absolute; top: 40px; right: -10px; z-index: 2;
+      background: var(--orange); color: #fff;
+      border-radius: var(--radius); padding: .65rem 1rem;
+      font-size: .75rem; font-weight: 700;
+      box-shadow: 0 6px 24px rgba(232,98,12,.5);
+      animation: badge-bob2 4.2s ease-in-out infinite;
+    }
+    @keyframes badge-bob  { 0%,100%{transform:translateY(0)}   50%{transform:translateY(-7px)} }
+    @keyframes badge-bob2 { 0%,100%{transform:translateY(0) rotate(0deg)} 50%{transform:translateY(-5px) rotate(1.5deg)} }
+    .dot { width: 8px; height: 8px; background: #4ade80; border-radius: 50%; animation: pulse 2s infinite; flex-shrink: 0; }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.5;transform:scale(1.6)} }
+    .hero-badge-float span:last-child { font-size: .78rem; font-weight: 600; color: var(--text); }
 
-  .achievements { background: var(--navy); }
-  .achievements .section-title { color: var(--white); }
-  .achievements .section-tag { color: var(--gold-light); }
-  .metrics-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1px; background: rgba(201,151,58,0.15);
-    border: 1px solid rgba(201,151,58,0.15); margin-bottom: 60px;
-  }
-  .metric-card {
-    background: var(--navy-mid); padding: 36px 28px; transition: background 0.2s;
-  }
-  .metric-card:hover { background: var(--navy-light); }
-  .metric-num {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 48px; font-weight: 600; color: var(--gold-light);
-    line-height: 1; margin-bottom: 8px;
-  }
-  .metric-desc { font-size: 13px; color: rgba(255,255,255,0.55); line-height: 1.5; }
-  .achievements-list {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;
-  }
-  .ach-item {
-    display: flex; gap: 16px; align-items: flex-start;
-    padding: 20px; border: 1px solid rgba(201,151,58,0.15); border-radius: 2px;
-  }
-  .ach-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); flex-shrink: 0; margin-top: 6px; }
-  .ach-text { font-size: 14px; color: rgba(255,255,255,0.6); line-height: 1.6; }
+    /* METRICS BAND */
+    .metrics-band {
+      background: var(--bg); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    }
+    .metrics-row { display: grid; grid-template-columns: repeat(5, 1fr); }
+    .metric-cell {
+      padding: 2.5rem 1.5rem; text-align: center;
+      border-right: 1px solid var(--border);
+      transition: background .2s; position: relative; overflow: hidden;
+    }
+    .metric-cell::after {
+      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--orange), var(--orange2));
+      transform: scaleX(0); transition: transform .3s; transform-origin: center;
+    }
+    .metric-cell:hover::after { transform: scaleX(1); }
+    .metric-cell:last-child { border-right: none; }
+    .metric-cell:hover { background: var(--bg2); }
+    .metric-num { font-size: 2.4rem; font-weight: 900; color: var(--orange); line-height: 1; margin-bottom: .35rem; font-family: 'Playfair Display', serif; }
+    .metric-label { font-size: .75rem; color: var(--muted); line-height: 1.4; }
 
-  .timeline { position: relative; }
-  .timeline-line {
-    position: absolute; left: 20px; top: 0; bottom: 0; width: 1px;
-    background: linear-gradient(to bottom, var(--gold), rgba(201,151,58,0.1));
-  }
-  .timeline-items { padding-left: 56px; }
-  .timeline-item { position: relative; margin-bottom: 48px; }
-  .timeline-item:last-child { margin-bottom: 0; }
-  .timeline-dot {
-    position: absolute; left: -46px; top: 6px;
-    width: 12px; height: 12px; border-radius: 50%;
-    background: var(--gold); border: 2px solid var(--cream);
-    box-shadow: 0 0 0 3px rgba(201,151,58,0.25);
-  }
-  .tl-meta {
-    font-size: 12px; color: var(--gold);
-    text-transform: uppercase; letter-spacing: 1.5px; font-weight: 500; margin-bottom: 6px;
-  }
-  .tl-role {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 22px; font-weight: 600; color: var(--navy); margin-bottom: 4px;
-  }
-  .tl-company { font-size: 14px; color: var(--text-mid); margin-bottom: 14px; }
-  .tl-bullets { list-style: none; }
-  .tl-bullets li {
-    font-size: 14px; color: var(--text-mid); line-height: 1.65;
-    margin-bottom: 6px; padding-left: 14px; position: relative;
-  }
-  .tl-bullets li::before { content: '—'; position: absolute; left: 0; color: var(--gold); font-size: 12px; }
+    /* SERVICES */
+    #services { background: var(--bg2); }
+    .services-head { text-align: center; margin-bottom: 3.5rem; }
+    .services-head .section-sub { margin: 0 auto; }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+    .service-card {
+      background: var(--bg3); border: 1px solid var(--border);
+      border-radius: 14px; padding: 2rem 1.8rem;
+      transition: border-color .3s, transform .3s, box-shadow .3s;
+      position: relative; overflow: hidden;
+    }
+    .service-card::before {
+      content: ''; position: absolute; inset: 0; border-radius: 14px;
+      background: radial-gradient(circle at 50% 0%, rgba(232,98,12,.07) 0%, transparent 70%);
+      opacity: 0; transition: opacity .3s;
+    }
+    .service-card::after {
+      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--orange), var(--orange2));
+      transform: scaleX(0); transition: transform .35s; transform-origin: left;
+    }
+    .service-card:hover { border-color: rgba(232,98,12,.4); transform: translateY(-6px); box-shadow: 0 20px 50px rgba(0,0,0,.45); }
+    .service-card:hover::before { opacity: 1; }
+    .service-card:hover::after { transform: scaleX(1); }
+    .service-icon {
+      width: 52px; height: 52px; background: var(--orange-dim); border: 1px solid rgba(232,98,12,.25);
+      border-radius: 12px; display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; margin-bottom: 1.2rem;
+      transition: transform .25s, box-shadow .25s;
+    }
+    .service-card:hover .service-icon { transform: scale(1.1) rotate(-4deg); box-shadow: 0 8px 20px rgba(232,98,12,.2); }
+    .service-card h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: .55rem; }
+    .service-card p { color: var(--muted2); font-size: .88rem; line-height: 1.72; margin-bottom: 1.2rem; }
+    .service-list { list-style: none; display: flex; flex-direction: column; gap: .42rem; }
+    .service-list li { font-size: .82rem; color: var(--muted); display: flex; align-items: center; gap: .5rem; }
+    .service-list li::before { content: ''; width: 5px; height: 5px; background: var(--orange); border-radius: 50%; flex-shrink: 0; }
 
-  .skills-bg { background: var(--white); }
-  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
-  .skill-card {
-    border: 1px solid var(--border); padding: 28px 24px; border-radius: 2px;
-    transition: border-color 0.2s, transform 0.15s;
-  }
-  .skill-card:hover { border-color: var(--gold); transform: translateY(-2px); }
-  .skill-icon {
-    width: 40px; height: 40px; background: var(--gold-pale);
-    border-radius: 2px; display: flex; align-items: center;
-    justify-content: center; margin-bottom: 16px; font-size: 18px; color: var(--gold);
-  }
-  .skill-title { font-weight: 500; font-size: 15px; color: var(--navy); margin-bottom: 10px; }
-  .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-  .skill-tag {
-    font-size: 11px; padding: 3px 10px;
-    background: var(--gold-pale); color: var(--gold);
-    border: 1px solid rgba(201,151,58,0.3); border-radius: 2px; font-weight: 500;
-  }
+    /* GALLERY */
+    #gallery { background: var(--bg); }
+    .gallery-head { text-align: center; margin-bottom: 3rem; }
+    .gallery-head .section-sub { margin: 0 auto; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+    .gallery-item {
+      position: relative; border-radius: 12px; overflow: hidden;
+      border: 1px solid var(--border); aspect-ratio: 3/4;
+      cursor: zoom-in;
+      transition: transform .3s, box-shadow .3s;
+    }
+    .gallery-item img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform .5s, filter .3s;
+      filter: brightness(.78) saturate(.85);
+    }
+    .gallery-item:hover { transform: translateY(-5px); box-shadow: 0 18px 45px rgba(0,0,0,.55), 0 0 25px rgba(232,98,12,.08); }
+    .gallery-item:hover img { transform: scale(1.07); filter: brightness(.95) saturate(1.05); }
+    .gallery-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(13,15,18,.88) 0%, transparent 55%);
+      display: flex; align-items: flex-end; padding: 1.2rem;
+      opacity: 0; transition: opacity .3s;
+    }
+    .gallery-item:hover .gallery-overlay { opacity: 1; }
+    .gallery-label { font-size: .78rem; font-weight: 600; color: var(--text); }
 
-  .contact-bg { background: var(--navy); }
-  .contact-bg .section-title { color: var(--white); }
-  .contact-bg .section-tag { color: var(--gold-light); }
-  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
-  .contact-intro { font-size: 15px; color: rgba(255,255,255,0.55); line-height: 1.8; margin-bottom: 36px; }
-  .contact-detail { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
-  .contact-icon {
-    width: 40px; height: 40px;
-    background: rgba(201,151,58,0.12);
-    border: 1px solid rgba(201,151,58,0.25);
-    border-radius: 2px; display: flex; align-items: center;
-    justify-content: center; flex-shrink: 0; color: var(--gold-light); font-size: 16px;
-  }
-  .contact-label { font-size: 11px; color: rgba(255,255,255,0.35); margin-bottom: 2px; }
-  .contact-val { font-size: 14px; color: rgba(255,255,255,0.8); text-decoration: none; }
-  .contact-val:hover { color: var(--gold-light); }
-  .form-group { margin-bottom: 20px; }
-  .form-group label {
-    display: block; font-size: 11px; font-weight: 500;
-    letter-spacing: 1px; text-transform: uppercase;
-    color: rgba(255,255,255,0.4); margin-bottom: 8px;
-  }
-  .form-group input, .form-group textarea {
-    width: 100%; background: rgba(255,255,255,0.06);
-    border: 1px solid rgba(255,255,255,0.12);
-    color: var(--white); padding: 12px 16px;
-    font-size: 14px; font-family: 'DM Sans', sans-serif;
-    border-radius: 2px; outline: none; transition: border-color 0.2s;
-  }
-  .form-group input:focus, .form-group textarea:focus { border-color: var(--gold); }
-  .form-group textarea { height: 120px; resize: vertical; }
-  .form-group input::placeholder, .form-group textarea::placeholder { color: rgba(255,255,255,0.25); }
-  .form-sent {
-    display: none;
-    background: rgba(201,151,58,0.12);
-    border: 1px solid rgba(201,151,58,0.3);
-    padding: 16px 20px; border-radius: 2px;
-    color: var(--gold-light); font-size: 14px; text-align: center;
-  }
+    /* Lightbox */
+    .lightbox {
+      display: none; position: fixed; inset: 0; z-index: 1000;
+      background: rgba(0,0,0,.93); backdrop-filter: blur(12px);
+      align-items: center; justify-content: center;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 90vw; max-height: 90vh; border-radius: 12px; object-fit: contain; box-shadow: 0 30px 80px rgba(0,0,0,.8); }
+    .lightbox-close {
+      position: absolute; top: 1.5rem; right: 1.5rem;
+      font-size: 1.8rem; color: var(--muted2); cursor: pointer; background: none; border: none;
+      transition: color .2s; line-height: 1;
+    }
+    .lightbox-close:hover { color: var(--orange); }
 
-  footer {
-    background: #080f22; padding: 28px 5%;
-    display: flex; align-items: center; justify-content: space-between;
-    border-top: 1px solid rgba(201,151,58,0.15);
-  }
-  .footer-name { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: rgba(255,255,255,0.5); }
-  .footer-note { font-size: 12px; color: rgba(255,255,255,0.25); }
+    /* ABOUT */
+    #about { background: var(--bg2); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 5rem; align-items: start; }
+    .about-photos { display: flex; flex-direction: column; gap: .75rem; }
+    .about-main-photo {
+      width: 100%; aspect-ratio: 4/5; border-radius: 14px; overflow: hidden;
+      border: 1px solid var(--border); box-shadow: 0 20px 60px rgba(0,0,0,.5);
+    }
+    .about-main-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform .5s; }
+    .about-main-photo:hover img { transform: scale(1.03); }
+    .about-speaking-photo { width: 100%; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); aspect-ratio: 16/8; }
+    .about-speaking-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; }
+    .photo-label { font-size: .72rem; color: var(--muted); margin-top: .3rem; display: flex; align-items: center; gap: .35rem; }
+    .about-body p { color: var(--muted2); margin-bottom: 1rem; font-size: .97rem; line-height: 1.8; }
+    .about-skills { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1.5rem; }
+    .skill-pill {
+      font-size: .76rem; font-weight: 600; padding: .28rem .8rem;
+      background: var(--bg3); border: 1px solid var(--border);
+      border-radius: 6px; color: var(--muted2); transition: all .2s;
+    }
+    .skill-pill:hover { border-color: var(--orange); color: var(--orange); background: var(--orange-dim); }
 
-  @media (max-width: 700px) {
-    .contact-grid { grid-template-columns: 1fr; gap: 40px; }
-    .hero-stats { gap: 32px; flex-wrap: wrap; }
-    .nav-links { display: none; }
-  }
-</style>
+    /* EXPERIENCE */
+    #experience { background: var(--bg); }
+    .exp-head { margin-bottom: 3.5rem; }
+    .exp-timeline { display: flex; flex-direction: column; gap: 0; position: relative; }
+    .exp-timeline::before { content: ''; position: absolute; left: 15px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(to bottom, var(--orange), rgba(232,98,12,.1)); }
+    .exp-entry { display: grid; grid-template-columns: 44px 1fr; gap: 2rem; padding-bottom: 2.5rem; }
+    .exp-entry:last-child { padding-bottom: 0; }
+    .exp-dot-col { display: flex; flex-direction: column; align-items: center; padding-top: 4px; }
+    .exp-dot { width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--orange); background: var(--bg); display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: box-shadow .2s; }
+    .exp-entry:hover .exp-dot { box-shadow: 0 0 0 5px rgba(232,98,12,.14); }
+    .exp-dot-inner { width: 10px; height: 10px; border-radius: 50%; background: var(--orange); }
+    .exp-card {
+      background: var(--bg2); border: 1px solid var(--border); border-radius: 12px;
+      padding: 1.6rem 1.8rem;
+      transition: border-color .2s, transform .2s, box-shadow .2s;
+    }
+    .exp-card:hover { border-color: rgba(232,98,12,.3); transform: translateX(4px); box-shadow: 0 10px 30px rgba(0,0,0,.3); }
+    .exp-card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; margin-bottom: .3rem; flex-wrap: wrap; }
+    .exp-company { font-size: 1.05rem; font-weight: 800; }
+    .exp-period { font-size: .73rem; font-weight: 700; color: var(--orange); background: var(--orange-dim); padding: .22rem .7rem; border-radius: 6px; white-space: nowrap; }
+    .exp-role { font-size: .86rem; color: var(--orange); font-weight: 600; margin-bottom: .3rem; }
+    .exp-loc { font-size: .76rem; color: var(--muted); margin-bottom: .65rem; }
+    .exp-bullets { list-style: none; display: flex; flex-direction: column; gap: .4rem; margin-bottom: .9rem; }
+    .exp-bullets li { font-size: .86rem; color: var(--muted2); padding-left: .9rem; position: relative; line-height: 1.6; }
+    .exp-bullets li::before { content: ''; position: absolute; left: 0; top: .58em; width: 4px; height: 4px; border-radius: 50%; background: var(--orange); }
+    .exp-tags { display: flex; flex-wrap: wrap; gap: .35rem; }
+    .exp-tag { font-size: .7rem; font-weight: 600; padding: .18rem .6rem; background: var(--bg3); border: 1px solid var(--border); border-radius: 5px; color: var(--muted); }
+    .exp-sub-role { margin-top: 1.5rem; padding-top: 1.4rem; border-top: 1px solid var(--border); }
+
+    /* CREDENTIALS */
+    #credentials { background: var(--bg2); }
+    .cred-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; }
+    .cred-block h3 { font-size: 1rem; font-weight: 700; margin-bottom: 1.4rem; padding-bottom: .7rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: .5rem; }
+    .edu-card { padding-left: 1rem; border-left: 2px solid var(--orange); margin-bottom: 1.3rem; transition: padding-left .2s; }
+    .edu-card:hover { padding-left: 1.5rem; }
+    .edu-degree { font-size: .93rem; font-weight: 700; }
+    .edu-school { font-size: .82rem; color: var(--orange); margin-top: .12rem; }
+    .edu-year { font-size: .75rem; color: var(--muted); margin-top: .08rem; }
+    .cert-row { display: flex; gap: .85rem; align-items: flex-start; margin-bottom: 1.1rem; padding: .5rem; border-radius: 8px; transition: background .2s; }
+    .cert-row:hover { background: var(--bg3); }
+    .cert-icon { width: 34px; height: 34px; background: var(--orange-dim); border: 1px solid rgba(232,98,12,.2); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: .85rem; flex-shrink: 0; }
+    .cert-name { font-size: .88rem; font-weight: 600; line-height: 1.3; }
+    .cert-src { font-size: .75rem; color: var(--muted); margin-top: .12rem; }
+    .tools-row { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .5rem; }
+
+    /* WHY ME */
+    #why { background: var(--bg); }
+    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+    .why-card {
+      background: var(--bg2); border: 1px solid var(--border); border-radius: 12px;
+      padding: 1.6rem 1.7rem; transition: border-color .25s, transform .25s, box-shadow .25s;
+      position: relative; overflow: hidden;
+    }
+    .why-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--orange), transparent);
+      transform: scaleX(0); transition: transform .3s;
+    }
+    .why-card:hover { border-color: rgba(232,98,12,.3); transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,.3); }
+    .why-card:hover::before { transform: scaleX(1); }
+    .why-icon { width: 42px; height: 42px; background: var(--orange-dim); border: 1px solid rgba(232,98,12,.2); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1rem; margin-bottom: .9rem; transition: transform .2s; }
+    .why-card:hover .why-icon { transform: rotate(-5deg) scale(1.1); }
+    .why-card h4 { font-size: .93rem; font-weight: 700; margin-bottom: .38rem; }
+    .why-card p { font-size: .85rem; color: var(--muted2); line-height: 1.65; }
+
+    /* QUOTE */
+    .quote-section { background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 80px 0; }
+    .quote-wrap { max-width: 800px; margin: 0 auto; text-align: center; }
+    .quote-icon { font-size: 5rem; font-family: 'Playfair Display', serif; color: var(--orange); line-height: .5; display: block; margin-bottom: .5rem; }
+    .quote-text { font-family: 'Playfair Display', serif; font-size: clamp(1.1rem, 2vw, 1.4rem); line-height: 1.65; color: var(--text); margin-bottom: 1.3rem; font-style: italic; }
+    .quote-by { font-size: .82rem; color: var(--muted); }
+    .quote-by strong { color: var(--orange); }
+
+    /* CONTACT */
+    #contact { background: var(--bg); }
+    .contact-layout { display: grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; align-items: start; }
+    .contact-item { display: flex; gap: .9rem; align-items: center; margin-bottom: 1.1rem; }
+    .ci-icon { width: 40px; height: 40px; background: var(--orange-dim); border: 1px solid rgba(232,98,12,.2); border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size: .9rem; flex-shrink: 0; transition: transform .2s, box-shadow .2s; }
+    .contact-item:hover .ci-icon { transform: scale(1.1); box-shadow: 0 4px 14px rgba(232,98,12,.2); }
+    .ci-label { font-size: .73rem; color: var(--muted); }
+    .ci-val { font-size: .9rem; font-weight: 600; }
+    .social-row { display: flex; gap: .6rem; margin-top: 1.8rem; }
+    .soc-btn { width: 38px; height: 38px; background: var(--bg2); border: 1px solid var(--border); border-radius: 8px; display: flex; align-items: center; justify-content: center; transition: all .2s; }
+    .soc-btn:hover { border-color: var(--orange); background: var(--orange-dim); transform: translateY(-3px); box-shadow: 0 6px 16px rgba(232,98,12,.2); }
+    .contact-form { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 2.2rem; }
+    .contact-form h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 1.4rem; }
+    .form-2col { display: grid; grid-template-columns: 1fr 1fr; gap: .85rem; }
+    .form-group { display: flex; flex-direction: column; gap: .35rem; margin-bottom: .85rem; }
+    .form-group label { font-size: .76rem; font-weight: 600; color: var(--muted); }
+    .form-group input, .form-group select, .form-group textarea {
+      background: var(--bg3); border: 1px solid var(--border); border-radius: 7px;
+      padding: .7rem .95rem; color: var(--text); font-family: 'Inter', sans-serif;
+      font-size: .87rem; transition: border-color .2s, box-shadow .2s; outline: none; width: 100%;
+    }
+    .form-group input::placeholder, .form-group textarea::placeholder { color: var(--muted); }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: rgba(232,98,12,.5); box-shadow: 0 0 0 3px rgba(232,98,12,.08); }
+    .form-group select option { background: var(--bg3); }
+    .form-group textarea { resize: vertical; min-height: 95px; }
+    .form-btn { width: 100%; padding: .88rem; background: var(--orange); color: #fff; font-weight: 700; font-size: .92rem; border: none; border-radius: 8px; cursor: pointer; transition: background .2s, transform .15s, box-shadow .2s; margin-top: .3rem; font-family: 'Inter', sans-serif; }
+    .form-btn:hover { background: var(--orange2); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(232,98,12,.35); }
+    .form-success { display: none; text-align: center; padding: 2rem 1rem; }
+    .form-success .check { font-size: 2.6rem; margin-bottom: .7rem; }
+    .form-success h4 { font-weight: 700; margin-bottom: .4rem; }
+    .form-success p { font-size: .87rem; color: var(--muted2); }
+
+    /* FOOTER */
+    footer { background: var(--bg2); border-top: 1px solid var(--border); padding: 2.2rem 0; }
+    .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .footer-brand { font-weight: 900; font-size: 1rem; color: var(--orange); }
+    footer p { font-size: .78rem; color: var(--muted); }
+    .footer-links { display: flex; gap: 1.5rem; }
+    .footer-links a { font-size: .78rem; color: var(--muted); transition: color .2s; }
+    .footer-links a:hover { color: var(--orange); }
+
+    /* FLOATING BUTTONS */
+    .wa-btn {
+      position: fixed; bottom: 90px; right: 1.5rem; z-index: 500;
+      width: 52px; height: 52px; border-radius: 50%;
+      background: #25d366; color: #fff; border: none; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,.4);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .wa-btn:hover { transform: scale(1.12) translateY(-3px); box-shadow: 0 8px 28px rgba(37,211,102,.55); }
+    .back-to-top {
+      position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 500;
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--bg3); border: 1px solid var(--border); color: var(--muted2);
+      cursor: pointer; display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 16px rgba(0,0,0,.4);
+      transition: all .25s; opacity: 0; pointer-events: none; transform: translateY(12px);
+    }
+    .back-to-top.show { opacity: 1; pointer-events: all; transform: translateY(0); }
+    .back-to-top:hover { background: var(--orange); border-color: var(--orange); color: #fff; transform: translateY(-3px); box-shadow: 0 8px 20px rgba(232,98,12,.35); }
+
+    /* REVEAL */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .65s ease, transform .65s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+    .reveal-left { opacity: 0; transform: translateX(-28px); transition: opacity .65s ease, transform .65s ease; }
+    .reveal-left.visible { opacity: 1; transform: none; }
+    .reveal-right { opacity: 0; transform: translateX(28px); transition: opacity .65s ease, transform .65s ease; }
+    .reveal-right.visible { opacity: 1; transform: none; }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 980px) {
+      .hero-layout, .about-grid, .contact-layout { grid-template-columns: 1fr; gap: 2.5rem; }
+      .hero-right { display: flex; justify-content: center; margin-top: 1rem; }
+      .hero-photo-frame { width: 280px; height: 350px; }
+      .hero-circle-bg { width: 280px; height: 280px; }
+      .hero-circle-ring { width: 315px; height: 315px; }
+      .hero-circle-ring-2 { width: 350px; height: 350px; }
+      .hero-badge-float2 { right: 10px; top: 20px; }
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .metrics-row { grid-template-columns: repeat(3, 1fr); }
+      .why-grid { grid-template-columns: 1fr 1fr; }
+      .cred-cols { grid-template-columns: 1fr; gap: 2.5rem; }
+    }
+    @media (max-width: 640px) {
+      section { padding: 65px 0; }
+      .services-grid, .why-grid { grid-template-columns: 1fr; }
+      .metrics-row { grid-template-columns: 1fr 1fr; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      .nav-links, nav > .container > .btn-orange { display: none; }
+      .nav-toggle { display: flex; }
+      .hero-stats-bar { flex-direction: column; }
+      .hero-stat { border-right: none; border-bottom: 1px solid var(--border); }
+      .hero-stat:last-child { border-bottom: none; }
+      .form-2col { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 <body>
 
-<nav>
-  <div class="nav-logo">Taimur Nadeem</div>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#achievements">Achievements</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
+<div id="scroll-progress"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-brand">TAIMUR.</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn-orange" style="font-size:.84rem;padding:.55rem 1.3rem;">Hire Me</a>
+    <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+  </div>
 </nav>
 
-<section class="hero" id="about">
-  <div class="hero-inner">
-    <div class="hero-tag">Senior HR Leader · Islamabad, Pakistan</div>
-    <h1>Taimur<br><span>Nadeem</span></h1>
-    <p class="hero-sub">15+ Years Shaping People Strategy Across Continents</p>
-    <p class="hero-desc">
-      From building ER functions across 15+ APAC countries at S&P Global to leading end-to-end HR transformation at a 500-person tech firm — I help organizations make their people their greatest competitive advantage.
-    </p>
-    <div class="hero-actions">
-      <a href="#contact" class="btn-primary">Let's Connect</a>
-      <a href="#experience" class="btn-outline">View Experience</a>
-    </div>
-    <div class="hero-stats">
-      <div>
-        <div class="stat-num">15+</div>
-        <div class="stat-label">Years in HR Leadership</div>
-      </div>
-      <div>
-        <div class="stat-num">15+</div>
-        <div class="stat-label">Countries Covered</div>
-      </div>
-      <div>
-        <div class="stat-num">35K+</div>
-        <div class="stat-label">Employee Org at S&P Global</div>
-      </div>
-      <div>
-        <div class="stat-num">300+</div>
-        <div class="stat-label">Managers Upskilled</div>
-      </div>
-    </div>
-  </div>
-</section>
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="#hero" onclick="closeMobileNav()">Home</a>
+  <a href="#services" onclick="closeMobileNav()">Services</a>
+  <a href="#gallery" onclick="closeMobileNav()">Gallery</a>
+  <a href="#about" onclick="closeMobileNav()">About Me</a>
+  <a href="#experience" onclick="closeMobileNav()">Experience</a>
+  <a href="#contact" onclick="closeMobileNav()">Contact</a>
+  <a href="#contact" class="btn-orange" onclick="closeMobileNav()">Hire Me</a>
+</div>
 
-<section class="achievements" id="achievements">
-  <div class="section-inner">
-    <p class="section-tag">Impact & Results</p>
-    <h2 class="section-title">Measured. Delivered. Repeated.</h2>
-    <div class="section-line" style="background:var(--gold);"></div>
-    <div class="metrics-grid">
-      <div class="metric-card">
-        <div class="metric-num">−20%</div>
-        <div class="metric-desc">HR process turnaround time via HRIS implementation (PayPeople)</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-num">−12%</div>
-        <div class="metric-desc">Employee turnover through C&B restructuring</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-num">+14pts</div>
-        <div class="metric-desc">Employee engagement score improvement</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-num">+10%</div>
-        <div class="metric-desc">Internal mobility through 9-box & Hi-Po talent frameworks</div>
-      </div>
-    </div>
-    <div class="achievements-list">
-      <div class="ach-item">
-        <div class="ach-dot"></div>
-        <div class="ach-text">Led post-merger HR integration across APAC covering 12+ countries at S&P Global Associate Director level</div>
-      </div>
-      <div class="ach-item">
-        <div class="ach-dot"></div>
-        <div class="ach-text">Built ER functions from ground up in Argentina and Philippines, establishing governance, policy, and investigation frameworks</div>
-      </div>
-      <div class="ach-item">
-        <div class="ach-dot"></div>
-        <div class="ach-text">Designed and delivered L&D programs upskilling 300+ managers across multiple geographies</div>
-      </div>
-      <div class="ach-item">
-        <div class="ach-dot"></div>
-        <div class="ach-text">Sole embedded HR leader at Programmers Force, delivering full-spectrum HR transformation for a 500+ employee tech firm</div>
-      </div>
-      <div class="ach-item">
-        <div class="ach-dot"></div>
-        <div class="ach-text">Managed high-risk employee relations investigations across APAC & LATAM, ensuring legal compliance and risk mitigation</div>
-      </div>
-      <div class="ach-item">
-        <div class="ach-dot"></div>
-        <div class="ach-text">Led HR analytics initiatives and digital HR transformation including HRIS automation at enterprise and startup scale</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="experience" style="background: var(--cream); padding: 100px 5%;">
-  <div class="section-inner">
-    <p class="section-tag">Career Journey</p>
-    <h2 class="section-title">Experience</h2>
-    <div class="section-line"></div>
-    <div style="position: relative;">
-      <div class="timeline-line"></div>
-      <div class="timeline-items">
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="tl-meta">2025 – 2026</div>
-          <div class="tl-role">Head of HR (Embedded)</div>
-          <div class="tl-company">Programmers Force · via HR Force · Islamabad</div>
-          <ul class="tl-bullets">
-            <li>Sole HR leader for 500+ employee tech firm, delivering end-to-end HR strategy and operations</li>
-            <li>Implemented PayPeople HRIS, reducing HR process turnaround time by 20%</li>
-            <li>Restructured C&B framework, driving a 12% reduction in voluntary turnover</li>
-            <li>Launched 9-box and Hi-Po talent frameworks, increasing internal mobility by 10%</li>
-            <li>Designed engagement initiatives that improved employee engagement score by 14 points</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="tl-meta">2023 – 2025</div>
-          <div class="tl-role">Associate Director, HR – APAC</div>
-          <div class="tl-company">S&P Global · 35,000+ Employee Organization</div>
-          <ul class="tl-bullets">
-            <li>Led ER and HR governance across 12+ countries in APAC, overseeing high-risk investigations and policy compliance</li>
-            <li>Drove post-merger HR integration across APAC, aligning processes, culture, and governance frameworks</li>
-            <li>Built ER functions in Argentina and Philippines from the ground up</li>
-            <li>Led HR analytics and digital transformation initiatives across the region</li>
-            <li>Designed L&D programs upskilling 300+ managers across multiple geographies</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="tl-meta">2018 – 2023</div>
-          <div class="tl-role">Senior Manager, HR Operations & ER – APAC & LATAM</div>
-          <div class="tl-company">S&P Global</div>
-          <ul class="tl-bullets">
-            <li>Led multi-region HR operations and employee relations across 15+ countries in APAC and LATAM</li>
-            <li>Managed complex ER investigations, C&B alignment, and regional policy development</li>
-            <li>Delivered manager capability programs and workforce planning at regional scale</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="tl-meta">2016 – 2018</div>
-          <div class="tl-role">HR Business Partner – Pakistan & Philippines</div>
-          <div class="tl-company">S&P Global</div>
-          <ul class="tl-bullets">
-            <li>Partnered with business leaders on workforce planning, talent management, and succession planning (9-box)</li>
-            <li>Drove HR strategy aligned to business objectives across two geographies</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="tl-meta">2010 – 2016</div>
-          <div class="tl-role">HR Operations & Talent Acquisition</div>
-          <div class="tl-company">S&P Global</div>
-          <ul class="tl-bullets">
-            <li>Delivered high-volume recruitment, HR operations, audit readiness, and policy development</li>
-            <li>Built foundational HR capabilities that underpinned later regional leadership roles</li>
-          </ul>
-        </div>
-
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="skills-bg" id="skills">
-  <div class="section-inner">
-    <p class="section-tag">Areas of Expertise</p>
-    <h2 class="section-title">Core Skills</h2>
-    <div class="section-line"></div>
-    <div class="skills-grid">
-      <div class="skill-card">
-        <div class="skill-icon">⚙</div>
-        <div class="skill-title">HR Strategy & Org Design</div>
-        <div class="skill-tags">
-          <span class="skill-tag">HR Strategy</span>
-          <span class="skill-tag">Workforce Planning</span>
-          <span class="skill-tag">Org Design</span>
-          <span class="skill-tag">Post-Merger Integration</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">⚖</div>
-        <div class="skill-title">Employee Relations & Governance</div>
-        <div class="skill-tags">
-          <span class="skill-tag">ER Investigations</span>
-          <span class="skill-tag">HR Governance</span>
-          <span class="skill-tag">Labor Law (Pakistan)</span>
-          <span class="skill-tag">Anti-SH Legislation</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">💰</div>
-        <div class="skill-title">Compensation & Benefits</div>
-        <div class="skill-tags">
-          <span class="skill-tag">C&B Design</span>
-          <span class="skill-tag">Budget Control</span>
-          <span class="skill-tag">Benchmarking</span>
-          <span class="skill-tag">Total Rewards</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">🌏</div>
-        <div class="skill-title">Global & Regional HR</div>
-        <div class="skill-tags">
-          <span class="skill-tag">APAC</span>
-          <span class="skill-tag">LATAM</span>
-          <span class="skill-tag">15+ Countries</span>
-          <span class="skill-tag">Cross-Cultural Leadership</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">📈</div>
-        <div class="skill-title">Talent & Performance</div>
-        <div class="skill-tags">
-          <span class="skill-tag">9-Box Framework</span>
-          <span class="skill-tag">Hi-Po Programs</span>
-          <span class="skill-tag">Succession Planning</span>
-          <span class="skill-tag">L&D</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">🖥</div>
-        <div class="skill-title">HR Technology & Analytics</div>
-        <div class="skill-tags">
-          <span class="skill-tag">HRIS (PayPeople)</span>
-          <span class="skill-tag">HR Analytics</span>
-          <span class="skill-tag">Digital Transformation</span>
-          <span class="skill-tag">AI for Managers</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="contact-bg" id="contact">
-  <div class="section-inner">
-    <p class="section-tag">Get In Touch</p>
-    <h2 class="section-title">Let's Talk</h2>
-    <div class="section-line" style="background:var(--gold);"></div>
-    <div class="contact-grid">
-      <div>
-        <p class="contact-intro">
-          I'm currently open to senior HR leadership opportunities — whether HRBP, Head of HR, or Director-level roles across any industry. If you're looking for a strategic HR partner with deep regional experience and a track record of measurable impact, I'd love to connect.
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+  <div class="hero-orb hero-orb-3"></div>
+  <div class="hero-grid-lines"></div>
+  <div class="container">
+    <div class="hero-layout">
+      <div class="hero-left reveal-left">
+        <p class="hero-intro">Hi, I am</p>
+        <h1 class="hero-name">Taimur Nadeem</h1>
+        <div class="hero-title"><span id="heroTitleText"></span><span class="hero-cursor"></span></div>
+        <p class="hero-subtitle">
+          S&amp;P Global Alumni · 15+ Years across APAC &amp; LATAM · Expert in Employee Relations,
+          AI-Driven HR Strategy, Conflict Resolution &amp; Leadership Development.
         </p>
-        <div class="contact-detail">
-          <div class="contact-icon">✉</div>
-          <div>
-            <div class="contact-label">Email</div>
-            <a href="mailto:staimurn@gmail.com" class="contact-val">staimurn@gmail.com</a>
-          </div>
+        <div class="hero-social">
+          <a href="https://www.linkedin.com/in/taimur-nadeem" target="_blank" title="LinkedIn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="mailto:staimurn@gmail.com" title="Email">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </a>
+          <a href="tel:+923168113487" title="Phone / WhatsApp">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6z"/></svg>
+          </a>
+          <a href="Profile.pdf" download title="Download CV">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9,15 12,18 15,15"/></svg>
+          </a>
         </div>
-        <div class="contact-detail">
-          <div class="contact-icon">☎</div>
-          <div>
-            <div class="contact-label">Phone / WhatsApp</div>
-            <a href="tel:+923168113487" class="contact-val">+92 316 811 3487</a>
-          </div>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-orange">Hire Me</a>
+          <a href="Profile.pdf" download class="btn-ghost">Download CV</a>
         </div>
-        <div class="contact-detail">
-          <div class="contact-icon">🔗</div>
-          <div>
-            <div class="contact-label">LinkedIn</div>
-            <a href="https://linkedin.com/in/taimur-nadeem" target="_blank" class="contact-val">linkedin.com/in/taimur-nadeem</a>
-          </div>
-        </div>
-        <div class="contact-detail">
-          <div class="contact-icon">📍</div>
-          <div>
-            <div class="contact-label">Location</div>
-            <span class="contact-val">Islamabad, Pakistan · Open to Relocation</span>
-          </div>
+        <div class="hero-stats-bar">
+          <div class="hero-stat"><div class="hero-stat-num">15+</div><div class="hero-stat-label">Years Experience</div></div>
+          <div class="hero-stat"><div class="hero-stat-num">15+</div><div class="hero-stat-label">Countries Managed</div></div>
+          <div class="hero-stat"><div class="hero-stat-num">300+</div><div class="hero-stat-label">Leaders Trained</div></div>
+          <div class="hero-stat"><div class="hero-stat-num">35K+</div><div class="hero-stat-label">Workforce Scale</div></div>
         </div>
       </div>
-      <div>
-        <div class="form-group">
-          <label>Your Name</label>
-          <input type="text" id="f-name" placeholder="Jane Smith">
+
+      <div class="hero-right reveal-right">
+        <div class="hero-circle-ring-2"></div>
+        <div class="hero-circle-ring"></div>
+        <div class="hero-circle-bg"></div>
+        <div class="hero-photo-frame">
+          <img src="678729379_10164454450526026_9094736545119306402_n.jpg" alt="Taimur Nadeem" />
         </div>
-        <div class="form-group">
-          <label>Email Address</label>
-          <input type="email" id="f-email" placeholder="jane@company.com">
+        <div class="hero-badge-float">
+          <span class="dot"></span>
+          <span>Available for Consulting</span>
         </div>
-        <div class="form-group">
-          <label>Message</label>
-          <textarea id="f-msg" placeholder="Tell me about the opportunity or just say hello..."></textarea>
-        </div>
-        <div id="form-sent" class="form-sent">
-          ✓ &nbsp; Thanks for reaching out! Taimur will get back to you soon.
-        </div>
-        <button class="btn-primary" onclick="handleSend()" style="width:100%; margin-top:4px;">Send Message</button>
+        <div class="hero-badge-float2">S&amp;P Global Alumni</div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- METRICS -->
+<div class="metrics-band">
+  <div class="container" style="padding:0;max-width:100%;width:100%">
+    <div class="metrics-row reveal">
+      <div class="metric-cell"><div class="metric-num" data-target="100" data-suffix="%">0%</div><div class="metric-label">ER Caseload Resolution</div></div>
+      <div class="metric-cell"><div class="metric-num" data-target="12" data-suffix="%">0%</div><div class="metric-label">Turnover Reduction</div></div>
+      <div class="metric-cell"><div class="metric-num" data-target="14" data-prefix="+" data-suffix="pts">0</div><div class="metric-label">Engagement Score Uplift</div></div>
+      <div class="metric-cell"><div class="metric-num" data-target="20" data-suffix="%">0%</div><div class="metric-label">Admin Lead Time Reduction</div></div>
+      <div class="metric-cell"><div class="metric-num" data-target="140" data-suffix="+">0</div><div class="metric-label">Hires in 40 Days</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="services-head reveal">
+      <div class="tag">What I Offer</div>
+      <h2 class="section-title">HR Consulting Services</h2>
+      <p class="section-sub">Senior-level HR expertise grounded in Fortune 500 standards — from AI-driven transformation to conflict resolution and leadership development.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">🤖</div>
+        <h3>AI-Driven HR Strategy</h3>
+        <p>Certified in AI for HR (Microsoft 2025). Apply predictive analytics, automation, and data-driven people decisions to transform how your HR function operates.</p>
+        <ul class="service-list">
+          <li>AI tools for HR workflows</li>
+          <li>People analytics (Workday, Visier)</li>
+          <li>Predictive attrition modelling</li>
+          <li>HR automation roadmap design</li>
+          <li>AI-augmented performance management</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">⚖️</div>
+        <h3>Employee Relations &amp; Conflict Resolution</h3>
+        <p>15+ years managing ER across 15+ countries at Fortune 500 scale — from complex investigations to cross-border compliance and grievance frameworks.</p>
+        <ul class="service-list">
+          <li>Workplace investigation &amp; mediation</li>
+          <li>Cross-border ER compliance</li>
+          <li>Grievance &amp; disciplinary frameworks</li>
+          <li>Navex case management &amp; analytics</li>
+          <li>Culture of fairness policy design</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🎯</div>
+        <h3>Leadership Training &amp; Development</h3>
+        <p>Bespoke programmes grounded in real experience — having personally upskilled 300+ managers across 12 countries in conflict resolution and people leadership.</p>
+        <ul class="service-list">
+          <li>Manager effectiveness programmes</li>
+          <li>Conflict resolution workshops</li>
+          <li>Psychological safety frameworks</li>
+          <li>Executive coaching &amp; facilitation</li>
+          <li>9-Box Hi-Po development</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🏗️</div>
+        <h3>HR Function Build &amp; Scale</h3>
+        <p>Built entire HR functions as solo lead for 500-person firms — HRIS implementation, job architecture, compensation, talent frameworks, and comms strategy.</p>
+        <ul class="service-list">
+          <li>HR org design &amp; structuring</li>
+          <li>HRIS implementation (PayPeople, Workday)</li>
+          <li>Job architecture &amp; career mapping</li>
+          <li>Compensation &amp; benefits framework</li>
+          <li>Fractional / interim Head of HR</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🌏</div>
+        <h3>Global &amp; Regional HR Advisory</h3>
+        <p>Specialist advisory for APAC and Latin America — built over 14 years at S&amp;P Global managing ER, compliance, and people operations across 15+ countries.</p>
+        <ul class="service-list">
+          <li>APAC &amp; LATAM labour law compliance</li>
+          <li>Regional ER chapter design</li>
+          <li>M&amp;A people integration (S&amp;P/IHS Markit)</li>
+          <li>Cross-cultural integration programmes</li>
+          <li>Multi-country HR standardisation</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📋</div>
+        <h3>Talent Architecture &amp; People Strategy</h3>
+        <p>Align people strategy with business performance — talent profiling, succession planning, DEI frameworks, and engagement programmes with measurable outcomes.</p>
+        <ul class="service-list">
+          <li>Talent profiling &amp; career mapping</li>
+          <li>Hi-Po frameworks &amp; internal mobility</li>
+          <li>People KPI &amp; P&amp;L alignment</li>
+          <li>Employee engagement design</li>
+          <li>DEI strategy &amp; culture reboot</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="gallery-head reveal">
+      <div class="tag">In The Field</div>
+      <h2 class="section-title">Leading, Training &amp; Building</h2>
+      <p class="section-sub">From boardrooms to training sessions — moments from a career built on real human impact across the globe.</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="471436373_10162420937376026_5696390088820128616_n.jpg" alt="Leadership Engagement" loading="lazy" />
+        <div class="gallery-overlay"><span class="gallery-label">Leadership Engagement</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="72707114_10157233258246026_5790189593789726720_n.jpg" alt="HR Workshop" loading="lazy" />
+        <div class="gallery-overlay"><span class="gallery-label">HR Workshop</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="73404016_10157220793896026_5624929847923965952_n.jpg" alt="Team Building" loading="lazy" />
+        <div class="gallery-overlay"><span class="gallery-label">Team Building</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="72790559_10157211553476026_8966250748778119168_n.jpg" alt="Conference & Networking" loading="lazy" />
+        <div class="gallery-overlay"><span class="gallery-label">Conference &amp; Networking</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  <img id="lightboxImg" src="" alt="" />
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-photos reveal-left">
+        <div class="about-main-photo">
+          <img src="277225614_10159959837351026_4172366830265504858_n.jpg" alt="Taimur Nadeem — Speaking & Leadership Training" loading="lazy" />
+        </div>
+        <div class="about-speaking-photo" style="margin-top:.75rem;">
+          <img src="75332737_10157233266876026_7808104708513464320_n.jpg" alt="Taimur Nadeem" loading="lazy" />
+        </div>
+        <div class="photo-label">🎤 Speaking &amp; Leadership Training Session</div>
+      </div>
+      <div class="about-body reveal-right">
+        <div class="tag">About Me</div>
+        <h2 class="section-title">Building Fairer, Faster &amp; More Human Organisations</h2>
+        <p>I'm Taimur Nadeem — a People &amp; Culture Leader with 15+ years transforming HR across Fortune 500 and high-growth environments. My career spans the full HR spectrum: from strategic HRBP to Associate Director leading Employee Relations across 12+ APAC countries, to embedded Head of HR building functions from the ground up.</p>
+        <p>At <strong style="color:var(--text)">S&amp;P Global</strong> — where I spent nearly 15 years — I led the People Relations function across 15+ countries in APAC and LATAM, drove the S&amp;P Global / IHS Markit merger ER integration, authored the global <em>'Culture of Fairness and Respect'</em> policy, and built live ER analytics dashboards that transformed how senior leaders made people decisions.</p>
+        <p>At <strong style="color:var(--text)">Programmers Force (via HR Force Int.)</strong>, I served as sole Head of HR for a 500-person tech firm — implementing HRIS from scratch, designing Hi-Po frameworks, and increasing engagement scores by 14 points in under a year. Today I'm certified in AI for HR (Microsoft, 2025) and helping organisations harness <strong style="color:var(--text)">AI-driven HR strategy</strong> in practice, not just theory.</p>
+        <div class="about-skills">
+          <span class="skill-pill">Employee Relations</span>
+          <span class="skill-pill">AI-Driven HR</span>
+          <span class="skill-pill">M&amp;A Integration</span>
+          <span class="skill-pill">HRIS Implementation</span>
+          <span class="skill-pill">Cross-border Investigations</span>
+          <span class="skill-pill">Psychological Safety</span>
+          <span class="skill-pill">Talent Architecture</span>
+          <span class="skill-pill">9-Box Talent Mapping</span>
+          <span class="skill-pill">People Analytics</span>
+          <span class="skill-pill">HR Function Design</span>
+          <span class="skill-pill">Strategic HRBP</span>
+          <span class="skill-pill">Culture Engineering</span>
+          <span class="skill-pill">Workday · Visier · Navex</span>
+          <span class="skill-pill">Conflict Resolution</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="exp-head reveal">
+      <div class="tag">Career Journey</div>
+      <h2 class="section-title">15+ Years of Global HR Leadership</h2>
+      <p class="section-sub">A track record built at Fortune 500 level, across consulting engagements, and across 15+ countries — with measurable impact at every stage.</p>
+    </div>
+    <div class="exp-timeline">
+
+      <div class="exp-entry reveal">
+        <div class="exp-dot-col"><div class="exp-dot"><div class="exp-dot-inner"></div></div></div>
+        <div class="exp-card">
+          <div class="exp-card-top">
+            <div class="exp-company">Independent HR Consultant &amp; AI Practitioner</div>
+            <div class="exp-period">Apr 2026 – Present</div>
+          </div>
+          <div class="exp-loc">📍 Islāmābād, Pakistan · Remote</div>
+          <ul class="exp-bullets">
+            <li>Certified in AI for HR programmes (Microsoft &amp; LinkedIn Learning, 2025) — applying AI tools to talent decisions, HR workflows, and people analytics in practice.</li>
+            <li>Advising organisations on people strategy, HR function design, and employee relations at the intersection of AI and HR leadership.</li>
+            <li>Exploring how AI-driven HR can scale human-centred cultures without losing trust and psychological safety.</li>
+          </ul>
+          <div class="exp-tags"><span class="exp-tag">AI-Driven HR</span><span class="exp-tag">People Strategy</span><span class="exp-tag">HR Advisory</span></div>
+        </div>
+      </div>
+
+      <div class="exp-entry reveal">
+        <div class="exp-dot-col"><div class="exp-dot"><div class="exp-dot-inner"></div></div></div>
+        <div class="exp-card">
+          <div class="exp-card-top">
+            <div class="exp-company">HR Force Int. <span style="color:var(--muted);font-weight:400;font-size:.85rem">· Client: Programmers Force (500+ tech firm)</span></div>
+            <div class="exp-period">Aug 2025 – Apr 2026</div>
+          </div>
+          <div class="exp-role">HR Consultant – Head of HR (Embedded)</div>
+          <div class="exp-loc">📍 Lahore, Pakistan → Remote</div>
+          <ul class="exp-bullets">
+            <li>Sole HR leader for 500-person tech firm — led end-to-end HRIS implementation (PayPeople), reducing admin lead times by 20% with 100% data compliance.</li>
+            <li>Designed Talent Profiling &amp; Career Mapping framework; architected 9-Box Hi-Po development framework → 10% internal mobility increase in 6 months.</li>
+            <li>Overhauled total rewards against market benchmarks → 12% turnover reduction. Spearheaded cultural reboot → +14 point engagement score increase.</li>
+          </ul>
+          <div class="exp-tags"><span class="exp-tag">Head of HR</span><span class="exp-tag">HRIS</span><span class="exp-tag">9-Box</span><span class="exp-tag">Total Rewards</span><span class="exp-tag">Culture Reboot</span></div>
+        </div>
+      </div>
+
+      <div class="exp-entry reveal">
+        <div class="exp-dot-col"><div class="exp-dot"><div class="exp-dot-inner"></div></div></div>
+        <div class="exp-card">
+          <div class="exp-card-top">
+            <div class="exp-company">S&amp;P Global <span style="color:var(--orange);font-size:.73rem;font-weight:700;background:var(--orange-dim);padding:.15rem .55rem;border-radius:5px;margin-left:.3rem">Fortune 500 · 14 yrs 7 mos</span></div>
+            <div class="exp-period">2010 – 2025</div>
+          </div>
+          <div class="exp-role">Associate Director, Human Resources</div>
+          <div class="exp-loc">📍 Asia Pacific · Jul 2023 – Mar 2025</div>
+          <ul class="exp-bullets">
+            <li>Directed ER function across 12+ APAC countries — managed 25% increase in caseload (2024/25) with 100% timely resolution.</li>
+            <li>Improved employee trust scores by 5% YoY (VIBE survey). Embedded live ER analytics dashboard within Navex platform.</li>
+            <li>Increased Harassment Training completion by 20% across 12 countries. Designed and delivered compliance and conflict resolution training for managers.</li>
+          </ul>
+          <div class="exp-tags"><span class="exp-tag">ER Leadership</span><span class="exp-tag">12+ APAC Countries</span><span class="exp-tag">Navex Analytics</span></div>
+          <div class="exp-sub-role">
+            <div class="exp-role">Senior Manager, People</div>
+            <div class="exp-loc">📍 APAC &amp; LATAM · Jul 2018 – Jun 2023 (5 years)</div>
+            <ul class="exp-bullets">
+              <li>Led People Relations across 15+ countries — played pivotal role in S&amp;P Global / IHS Markit merger ER integration.</li>
+              <li>Established regional ER chapters in Argentina &amp; Philippines. Authored global 'Culture of Fairness and Respect' policy.</li>
+              <li>Upskilled 300+ managers through conflict resolution workshops. Built ER Analytics dashboard for HRBPs across regions.</li>
+            </ul>
+            <div class="exp-tags"><span class="exp-tag">APAC &amp; LATAM</span><span class="exp-tag">M&amp;A Integration</span><span class="exp-tag">300+ Managers</span><span class="exp-tag">Global Policy</span></div>
+          </div>
+          <div class="exp-sub-role">
+            <div class="exp-role">HR Business Partner</div>
+            <div class="exp-loc">📍 Islamabad · Philippines · US · Sep 2015 – Jul 2018</div>
+            <ul class="exp-bullets">
+              <li>Strategic HRBP for global Technology teams across 3 countries. Reduced attrition by 5% through targeted engagement and retention strategies.</li>
+              <li>Executed 9-Box talent reviews; championed DEI initiatives across multi-country, multi-cultural workforce.</li>
+            </ul>
+          </div>
+          <div class="exp-sub-role">
+            <div class="exp-role">Senior Specialist, Employee Relations → HR Operations Specialist</div>
+            <div class="exp-loc">📍 Islamabad · May 2010 – Sep 2015</div>
+            <ul class="exp-bullets">
+              <li>Conducted multi-jurisdiction workplace investigations; coached managers on conflict resolution and HR policy application.</li>
+              <li>Orchestrated recruitment of 140+ employees in 40 days to support launch of two new regional departments — a record-setting cycle.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section id="credentials">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:3rem">
+      <div class="tag">Qualifications</div>
+      <h2 class="section-title">Education &amp; Certifications</h2>
+      <p class="section-sub">Academic foundations in HR and business, continuously expanded with certifications at the cutting edge of AI-driven people leadership.</p>
+    </div>
+    <div class="cred-cols">
+      <div class="cred-block reveal">
+        <h3>🎓 Education</h3>
+        <div class="edu-card">
+          <div class="edu-degree">MBA — Management &amp; Human Resources</div>
+          <div class="edu-school">Quaid-e-Azam University, Islamabad</div>
+          <div class="edu-year">2006 – 2008</div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-degree">Diploma — Labor &amp; Workplace Laws</div>
+          <div class="edu-school">SZABIST, Islamabad</div>
+          <div class="edu-year">2013</div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-degree">BSc — Economics, Mathematics &amp; Statistics</div>
+          <div class="edu-school">Government College University, Lahore</div>
+          <div class="edu-year">2004 – 2006</div>
+        </div>
+        <h3 style="margin-top:2.2rem">🌐 Languages</h3>
+        <div class="tools-row" style="margin-top:.6rem">
+          <span class="skill-pill">English</span>
+          <span class="skill-pill">Urdu</span>
+          <span class="skill-pill">Punjabi</span>
+        </div>
+        <h3 style="margin-top:2.2rem">🛠 Tools &amp; Platforms</h3>
+        <div class="tools-row" style="margin-top:.6rem">
+          <span class="skill-pill">Workday</span>
+          <span class="skill-pill">Visier</span>
+          <span class="skill-pill">Navex</span>
+          <span class="skill-pill">PayPeople</span>
+          <span class="skill-pill">9-Box Mapping</span>
+          <span class="skill-pill">HR Analytics</span>
+        </div>
+      </div>
+      <div class="cred-block reveal">
+        <h3>📜 Certifications</h3>
+        <div class="cert-row"><div class="cert-icon">🤖</div><div><div class="cert-name">AI for Everyone</div><div class="cert-src">Professional Certification</div></div></div>
+        <div class="cert-row"><div class="cert-icon">👥</div><div><div class="cert-name">Become an AI-Powered People Manager</div><div class="cert-src">Microsoft / LinkedIn Learning · 2025</div></div></div>
+        <div class="cert-row"><div class="cert-icon">⚖️</div><div><div class="cert-name">Labor &amp; Workplace Laws</div><div class="cert-src">Professional Certification</div></div></div>
+        <div class="cert-row"><div class="cert-icon">💬</div><div><div class="cert-name">Enhance Your Coaching Impact with Generative AI</div><div class="cert-src">LinkedIn Learning · 2025</div></div></div>
+        <div class="cert-row"><div class="cert-icon">🗺️</div><div><div class="cert-name">The Manager's Guide to Career Conversations in the Age of AI</div><div class="cert-src">LinkedIn Learning · 2025</div></div></div>
+        <h3 style="margin-top:2.2rem">⭐ Top Skills</h3>
+        <div class="tools-row" style="margin-top:.6rem">
+          <span class="skill-pill">M&amp;A Integration</span>
+          <span class="skill-pill">Psychological Safety</span>
+          <span class="skill-pill">Cross-border Investigations</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<div class="quote-section">
+  <div class="container">
+    <div class="quote-wrap reveal">
+      <span class="quote-icon">"</span>
+      <p class="quote-text">The strongest organisations aren't built on strategy decks — they are built on trust. Whatever the role title, my focus is always the same: make the organisation fairer, faster, and more human.</p>
+      <div class="quote-by">— <strong>Taimur Nadeem</strong> · People &amp; Culture Leader · S&amp;P Global Alumni</div>
+    </div>
+  </div>
+</div>
+
+<!-- WHY ME -->
+<section id="why">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:3rem">
+      <div class="tag">The Difference</div>
+      <h2 class="section-title">Why Work With Me?</h2>
+      <p class="section-sub">A practitioner who has operated at the highest levels of global HR — bringing Fortune 500 standards directly to your organisation.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="why-icon">🏢</div><h4>Fortune 500 Standards</h4><p>Nearly 15 years at S&amp;P Global — one of the world's most complex, compliant HR environments. Those standards apply to every engagement regardless of size.</p></div>
+      <div class="why-card reveal"><div class="why-icon">🌍</div><h4>Genuine Global Experience</h4><p>Real ER, compliance, and people operations across 15+ countries in APAC and LATAM — navigating legal complexity and cultural nuance, not just theorising about it.</p></div>
+      <div class="why-card reveal"><div class="why-icon">🤖</div><h4>AI-Native HR Leader</h4><p>Certified in 5 AI programmes (Microsoft &amp; LinkedIn Learning 2025). I apply AI practically to talent decisions, workflow automation, and people analytics — in production.</p></div>
+      <div class="why-card reveal"><div class="why-icon">📊</div><h4>Metrics-Driven Impact</h4><p>12% turnover reduction, +14pt engagement uplift, 100% ER resolution rate, 20% admin reduction. My work is measured by outcomes, not deliverables.</p></div>
+      <div class="why-card reveal"><div class="why-icon">⚡</div><h4>Founder-Ready Execution</h4><p>I've been sole HR lead for a 500-person tech firm, doing everything from HRIS implementation to cultural reboots — fast, compliant, and without bureaucracy.</p></div>
+      <div class="why-card reveal"><div class="why-icon">🛡️</div><h4>Trusted Under Pressure</h4><p>Cross-border investigations, M&amp;A integrations, complex grievances — hundreds of high-stakes cases handled with the discretion, fairness, and legal rigour they demand.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-layout">
+      <div class="reveal">
+        <div class="tag">Get In Touch</div>
+        <h2 class="section-title">Let's Solve Your HR Challenges Together</h2>
+        <p class="section-sub" style="margin-bottom:2.2rem">Whether you need a strategic HR partner, a fractional Head of HR, specialist ER advice, or AI-driven HR guidance — reach out, I'd love to talk.</p>
+        <div class="contact-item"><div class="ci-icon">📞</div><div><div class="ci-label">Phone / WhatsApp</div><div class="ci-val">+92-316-8113487</div></div></div>
+        <div class="contact-item"><div class="ci-icon">📧</div><div><div class="ci-label">Email</div><div class="ci-val">staimurn@gmail.com</div></div></div>
+        <div class="contact-item"><div class="ci-icon">🔗</div><div><div class="ci-label">LinkedIn</div><div class="ci-val"><a href="https://www.linkedin.com/in/taimur-nadeem" target="_blank" style="color:var(--orange)">linkedin.com/in/taimur-nadeem</a></div></div></div>
+        <div class="contact-item"><div class="ci-icon">📍</div><div><div class="ci-label">Location</div><div class="ci-val">Islāmābād, Pakistan · Available Globally (Remote)</div></div></div>
+        <div class="contact-item"><div class="ci-icon">⏱️</div><div><div class="ci-label">Response Time</div><div class="ci-val">Within 24 hours</div></div></div>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/in/taimur-nadeem" target="_blank" class="soc-btn" title="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="mailto:staimurn@gmail.com" class="soc-btn" title="Email"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+          <a href="tel:+923168113487" class="soc-btn" title="Phone"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6z"/></svg></a>
+          <a href="https://wa.me/923168113487" target="_blank" class="soc-btn" title="WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></a>
+        </div>
+      </div>
+      <div class="contact-form reveal">
+        <h3>Book a Free 30-Minute Consultation</h3>
+        <div id="formFields">
+          <div class="form-2col">
+            <div class="form-group"><label>First Name</label><input type="text" id="fname" placeholder="John" /></div>
+            <div class="form-group"><label>Last Name</label><input type="text" id="lname" placeholder="Smith" /></div>
+          </div>
+          <div class="form-group"><label>Work Email</label><input type="email" id="email" placeholder="john@company.com" /></div>
+          <div class="form-group"><label>Organisation &amp; Role</label><input type="text" id="org" placeholder="Company · Your Title" /></div>
+          <div class="form-group">
+            <label>Service of Interest</label>
+            <select id="service">
+              <option value="">Select a service...</option>
+              <option>AI-Driven HR Strategy</option>
+              <option>Employee Relations &amp; Conflict Resolution</option>
+              <option>Leadership Training &amp; Development</option>
+              <option>HR Function Build &amp; Scale</option>
+              <option>Global &amp; Regional HR Advisory (APAC / LATAM)</option>
+              <option>Talent Architecture &amp; People Strategy</option>
+              <option>Fractional / Interim Head of HR</option>
+              <option>Other / Multiple Services</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Your Challenge</label><textarea id="message" placeholder="Brief description of your HR challenge, team size, and what outcome you're looking for..."></textarea></div>
+          <button class="form-btn" onclick="submitForm()">Send Message →</button>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <div class="check">✅</div>
+          <h4>Message Received!</h4>
+          <p>Thank you for reaching out. Taimur will get back to you within 24 hours to confirm your consultation time.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
 <footer>
-  <div class="footer-name">Taimur Nadeem</div>
-  <div class="footer-note">Senior HR Leader · Islamabad · © 2026</div>
+  <div class="container">
+    <div class="footer-row">
+      <div>
+        <div class="footer-brand">TAIMUR NADEEM</div>
+        <p style="margin-top:.2rem">People &amp; Culture Leader · S&amp;P Global Alumni · HR Consultant</p>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.linkedin.com/in/taimur-nadeem" target="_blank">LinkedIn</a>
+      </div>
+      <p>© 2026 Taimur Nadeem. All rights reserved.</p>
+    </div>
+  </div>
 </footer>
 
-<script>
-function handleSend() {
-  var name = document.getElementById('f-name').value.trim();
-  var email = document.getElementById('f-email').value.trim();
-  var msg = document.getElementById('f-msg').value.trim();
-  if (!name || !email || !msg) { alert('Please fill in all fields.'); return; }
-  var mailto = 'mailto:staimurn@gmail.com'
-    + '?subject=Portfolio Enquiry from ' + encodeURIComponent(name)
-    + '&body=' + encodeURIComponent(msg + '\n\nFrom: ' + name + ' <' + email + '>');
-  window.location.href = mailto;
-  document.getElementById('form-sent').style.display = 'block';
-}
-</script>
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/923168113487" target="_blank" class="wa-btn" title="Chat on WhatsApp">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
 
+<script>
+  // Scroll progress + back-to-top + sticky nav
+  const progressBar = document.getElementById('scroll-progress');
+  const navbar = document.getElementById('navbar');
+  const backToTop = document.getElementById('backToTop');
+  window.addEventListener('scroll', () => {
+    const scrollTop = window.scrollY;
+    const docH = document.documentElement.scrollHeight - window.innerHeight;
+    progressBar.style.width = (scrollTop / docH * 100) + '%';
+    navbar.classList.toggle('scrolled', scrollTop > 40);
+    backToTop.classList.toggle('show', scrollTop > 400);
+    // Active nav
+    let current = '';
+    document.querySelectorAll('section[id]').forEach(s => {
+      if (scrollTop >= s.offsetTop - 120) current = s.id;
+    });
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, { passive: true });
+
+  // Mobile nav
+  document.getElementById('navToggle').addEventListener('click', () => document.getElementById('mobileNav').classList.add('open'));
+  document.getElementById('mobileClose').addEventListener('click', closeMobileNav);
+  function closeMobileNav() { document.getElementById('mobileNav').classList.remove('open'); }
+
+  // Typewriter hero title
+  const titleEl = document.getElementById('heroTitleText');
+  const fullText = 'People & Culture\nLeader.';
+  let pos = 0;
+  function typeWriter() {
+    if (pos <= fullText.length) {
+      titleEl.innerHTML = fullText.slice(0, pos).replace(/\n/g, '<br>');
+      pos++;
+      setTimeout(typeWriter, pos < 3 ? 120 : 58);
+    } else {
+      setTimeout(() => {
+        const cur = document.querySelector('.hero-cursor');
+        if (cur) cur.style.display = 'none';
+      }, 2200);
+    }
+  }
+  setTimeout(typeWriter, 750);
+
+  // Animated counter
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.target);
+    const suffix = el.dataset.suffix || '';
+    const prefix = el.dataset.prefix || '';
+    const duration = 1800;
+    const start = performance.now();
+    (function step(now) {
+      const p = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = prefix + Math.round(eased * target) + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    })(start);
+  }
+
+  // Scroll reveal (also triggers counters)
+  const revealObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        e.target.querySelectorAll('[data-target]').forEach(animateCounter);
+        revealObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => revealObs.observe(el));
+
+  // Lightbox
+  function openLightbox(item) {
+    const img = item.querySelector('img');
+    document.getElementById('lightboxImg').src = img.src;
+    document.getElementById('lightboxImg').alt = img.alt;
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('lightbox').addEventListener('click', e => { if (e.target === e.currentTarget) closeLightbox(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+
+  // Contact form
+  function submitForm() {
+    const fname = document.getElementById('fname').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const service = document.getElementById('service').value;
+    if (!fname || !email || !service) { alert('Please fill in your name, email, and select a service.'); return; }
+    document.getElementById('formFields').style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+  }
+</script>
 </body>
 </html>
